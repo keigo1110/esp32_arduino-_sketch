@@ -1,0 +1,26 @@
+# ===== Arduino Libraries =====
+# サードパーティライブラリはArduino IDEやライブラリマネージャから
+# 各自インストールするため、リポジトリには含めない
+libraries/
+
+# ===== macOS =====
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== Build Artifacts =====
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+build/
